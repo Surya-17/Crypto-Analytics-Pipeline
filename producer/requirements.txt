@@ -1,0 +1,6 @@
+# This requirements file installs only what the producer needs.
+# websockets handles Coinbase real-time feed, confluent-kafka publishes to Kafka,
+# and python-dotenv loads local environment variables from .env.
+websockets==12.0
+confluent-kafka==2.5.3
+python-dotenv==1.0.1

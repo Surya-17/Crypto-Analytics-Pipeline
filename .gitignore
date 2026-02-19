@@ -1,0 +1,26 @@
+# This file excludes generated/local artifacts so git history stays clean and focused.
+# You should commit source code and docs, not virtual envs, checkpoints, or machine state.
+
+# Python bytecode and virtual environments.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+**/.venv/
+venv/
+
+# Spark streaming checkpoints and local output state.
+spark_checkpoints/
+
+# Local environment variable file with secrets/config.
+.env
+
+# IDE and OS-specific metadata files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generic log files.
+*.log
